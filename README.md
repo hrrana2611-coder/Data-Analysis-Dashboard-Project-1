@@ -54,7 +54,7 @@ An interactive Excel dashboard that analyses Vrinda Store's 2022 online sales ac
 
 ## 🖼️ Dashboard Preview
 
-![<a href="https://github.com/hrrana2611-coder/Data-Analysis-Dashboard-Project-1/blob/main/vrinda_dashboard_HD.png?raw=true">Vrinda Store Dashboard</a>]
+-**Dashboard Screenshot:** [<a href="https://github.com/hrrana2611-coder/Data-Analysis-Dashboard-Project-1/blob/main/vrinda_dashboard_HD.png?raw=true">Vrinda Store Dashboard</a>]
 
 ---
 
